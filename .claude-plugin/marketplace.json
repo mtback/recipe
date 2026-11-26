@@ -1,0 +1,16 @@
+{
+  "name": "recipe",
+  "description": "Turn projects you built into recipes other people can build from.",
+  "owner": {
+    "name": "Michael Tidebäck",
+    "url": "https://github.com/mtback"
+  },
+  "plugins": [
+    {
+      "name": "recipe",
+      "source": "./plugins/recipe",
+      "description": "Turn an artifact or code project you built into a recipe: a paste-ready prompt that lets a friend get Claude to build something like it, tailored to them.",
+      "version": "0.3.1"
+    }
+  ]
+}
