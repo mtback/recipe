@@ -22,7 +22,7 @@ To get updates later: `/plugin marketplace update recipe`.
 
 **Claude app (claude.ai / desktop)**
 
-Download `recipe.plugin` from the [latest release](https://github.com/mtback/recipe/releases/latest) and upload it as a plugin in the app.
+Download [`recipe.plugin`](https://github.com/mtback/recipe/raw/main/dist/recipe.plugin) and upload it as a plugin in the app.
 
 ## Skills
 
